@@ -1,74 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-  <!-- Background -->
-  <rect width="1280" height="720" fill="#0d0d0d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="853" viewBox="0 0 1280 853">
+  <!-- Background fills entire frame -->
+  <rect width="1280" height="853" fill="#0d0d0d"/>
 
   <!-- TV Bezel -->
-  <rect x="140" y="60" width="1000" height="580" rx="24" fill="#111" stroke="#222" stroke-width="3"/>
+  <rect x="100" y="40" width="1080" height="660" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
 
   <!-- CRT Screen -->
-  <rect x="170" y="85" width="940" height="530" rx="6" fill="#000"/>
+  <rect x="128" y="64" width="1024" height="612" rx="6" fill="#000"/>
 
-  <!-- Scanlines overlay (subtle) -->
-  <rect x="170" y="85" width="940" height="530" rx="6" fill="url(#scanlines)" opacity="0.3"/>
-
-  <!-- Screen glow -->
-  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#00cccc" stop-opacity="0.06"/>
-    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
-  </radialGradient>
-  <rect x="170" y="85" width="940" height="530" rx="6" fill="url(#glow)"/>
-
-  <!-- Scanlines pattern -->
+  <!-- Scanlines -->
   <defs>
-    <pattern id="scanlines" x="0" y="0" width="1" height="22" patternUnits="userSpaceOnUse">
-      <rect x="0" y="20" width="1" height="2" fill="#000" opacity="0.4"/>
+    <pattern id="scan" x="0" y="0" width="1024" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="22" width="1024" height="2" fill="#000" opacity="0.35"/>
     </pattern>
+    <radialGradient id="phosphor" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00cccc" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
   </defs>
+  <rect x="128" y="64" width="1024" height="612" fill="url(#scan)"/>
+  <rect x="128" y="64" width="1024" height="612" fill="url(#phosphor)"/>
 
   <!-- Header row -->
-  <rect x="170" y="85" width="940" height="44" rx="0" fill="#001515"/>
-  <text x="188" y="116" font-family="Courier New, monospace" font-size="26" font-weight="bold" fill="#ffdd00">KIROTEXT</text>
-  <text x="370" y="116" font-family="Courier New, monospace" font-size="22" fill="#e8e8e8">  FRI DEC 04 2026</text>
-  <text x="1050" y="116" font-family="Courier New, monospace" font-size="24" fill="#00cccc">P100</text>
+  <rect x="128" y="64" width="1024" height="48" fill="#001515"/>
+  <text x="148" y="99" font-family="Courier New,monospace" font-size="28" font-weight="bold" fill="#ffdd00">KIROTEXT</text>
+  <text x="360" y="99" font-family="Courier New,monospace" font-size="24" fill="#e8e8e8">  FRI DEC 04 2026</text>
+  <text x="1080" y="99" font-family="Courier New,monospace" font-size="26" fill="#00cccc">P100</text>
 
-  <!-- Category: NEWS -->
-  <text x="188" y="168" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ffdd00">NEWS</text>
-  <text x="188" y="198" font-family="Courier New, monospace" font-size="20" fill="#00cccc">101</text>
-  <text x="248" y="198" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">FIVE DEAD IN SERIOUS INCIDENT AT</text>
-  <text x="188" y="224" font-family="Courier New, monospace" font-size="20" fill="#00cccc">102</text>
-  <text x="248" y="224" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">GLOBAL SUMMIT REACHES CLIMATE ACCORD</text>
-  <text x="188" y="250" font-family="Courier New, monospace" font-size="20" fill="#00cccc">103</text>
-  <text x="248" y="250" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">SPACE TELESCOPE SPOTS EARLIEST GALAXY</text>
+  <!-- NEWS -->
+  <text x="148" y="150" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ffdd00">NEWS</text>
+  <text x="148" y="182" font-family="Courier New,monospace" font-size="21" fill="#00cccc">101</text>
+  <text x="210" y="182" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">FIVE DEAD IN SERIOUS INCIDENT AT RUSSIAN</text>
+  <text x="148" y="208" font-family="Courier New,monospace" font-size="21" fill="#00cccc">102</text>
+  <text x="210" y="208" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">GLOBAL SUMMIT REACHES CLIMATE ACCORD</text>
+  <text x="148" y="234" font-family="Courier New,monospace" font-size="21" fill="#00cccc">103</text>
+  <text x="210" y="234" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">SPACE TELESCOPE SPOTS EARLIEST GALAXY</text>
 
-  <!-- Category: TECHNOLOGY -->
-  <text x="188" y="294" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ffdd00">TECHNOLOGY</text>
-  <text x="188" y="324" font-family="Courier New, monospace" font-size="20" fill="#00cccc">201</text>
-  <text x="248" y="324" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">AI AGENTS NOW WRITE MOST NEW CODE</text>
-  <text x="188" y="350" font-family="Courier New, monospace" font-size="20" fill="#00cccc">202</text>
-  <text x="248" y="350" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">QUANTUM ERROR CORRECTION MILESTONE</text>
+  <!-- TECHNOLOGY -->
+  <text x="148" y="278" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ffdd00">TECHNOLOGY</text>
+  <text x="148" y="310" font-family="Courier New,monospace" font-size="21" fill="#00cccc">201</text>
+  <text x="210" y="310" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">AI AGENTS NOW WRITE MOST NEW CODE</text>
+  <text x="148" y="336" font-family="Courier New,monospace" font-size="21" fill="#00cccc">202</text>
+  <text x="210" y="336" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">QUANTUM ERROR CORRECTION MILESTONE</text>
+  <text x="148" y="362" font-family="Courier New,monospace" font-size="21" fill="#00cccc">203</text>
+  <text x="210" y="362" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">RETRO COMPUTING FAIR DRAWS RECORD CROWD</text>
 
-  <!-- Category: SPORT -->
-  <text x="188" y="394" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ffdd00">SPORT</text>
-  <text x="188" y="424" font-family="Courier New, monospace" font-size="20" fill="#00cccc">301</text>
-  <text x="248" y="424" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">TITLE RACE GOES TO FINAL DAY</text>
-  <text x="188" y="450" font-family="Courier New, monospace" font-size="20" fill="#00cccc">302</text>
-  <text x="248" y="450" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">MARATHON RECORD FALLS IN CHICAGO</text>
+  <!-- SPORT -->
+  <text x="148" y="406" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ffdd00">SPORT</text>
+  <text x="148" y="438" font-family="Courier New,monospace" font-size="21" fill="#00cccc">301</text>
+  <text x="210" y="438" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">TITLE RACE GOES TO FINAL DAY</text>
+  <text x="148" y="464" font-family="Courier New,monospace" font-size="21" fill="#00cccc">302</text>
+  <text x="210" y="464" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">MARATHON RECORD FALLS IN CHICAGO</text>
+  <text x="148" y="490" font-family="Courier New,monospace" font-size="21" fill="#00cccc">303</text>
+  <text x="210" y="490" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">OLYMPIC HOSTS CONFIRMED FOR 2032</text>
 
-  <!-- Category: BUSINESS -->
-  <text x="188" y="494" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ffdd00">BUSINESS</text>
-  <text x="188" y="524" font-family="Courier New, monospace" font-size="20" fill="#00cccc">401</text>
-  <text x="248" y="524" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">MARKETS RALLY ON RATE CUT HOPES</text>
-  <text x="188" y="550" font-family="Courier New, monospace" font-size="20" fill="#00cccc">402</text>
-  <text x="248" y="550" font-family="Courier New, monospace" font-size="20" fill="#e8e8e8">CHIP MAKERS ANNOUNCE MEGA FAB</text>
+  <!-- BUSINESS -->
+  <text x="148" y="534" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ffdd00">BUSINESS</text>
+  <text x="148" y="566" font-family="Courier New,monospace" font-size="21" fill="#00cccc">401</text>
+  <text x="210" y="566" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">MARKETS RALLY ON RATE CUT HOPES</text>
+  <text x="148" y="592" font-family="Courier New,monospace" font-size="21" fill="#00cccc">402</text>
+  <text x="210" y="592" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">CHIP MAKERS ANNOUNCE MEGA FAB</text>
+  <text x="148" y="618" font-family="Courier New,monospace" font-size="21" fill="#00cccc">403</text>
+  <text x="210" y="618" font-family="Courier New,monospace" font-size="21" fill="#e8e8e8">RENEWABLES OVERTAKE FOSSIL FUELS IN EU</text>
 
   <!-- Fastext footer -->
-  <rect x="170" y="575" width="940" height="40" fill="#000a10"/>
-  <text x="188" y="602" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ff3333">INDEX</text>
-  <text x="423" y="602" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#00cc44">NEWS</text>
-  <text x="658" y="602" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ffdd00">TECH</text>
-  <text x="893" y="602" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#ff44cc">BSNS</text>
+  <rect x="128" y="628" width="1024" height="48" fill="#000a10"/>
+  <text x="148" y="660" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ff3333">INDEX</text>
+  <text x="400" y="660" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#00cc44">NEWS</text>
+  <text x="656" y="660" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ffdd00">TECH</text>
+  <text x="912" y="660" font-family="Courier New,monospace" font-size="24" font-weight="bold" fill="#ff44cc">BSNS</text>
 
-  <!-- Bottom brand bar -->
-  <text x="640" y="672" font-family="Courier New, monospace" font-size="18" fill="#00cccc" text-anchor="middle" letter-spacing="8">● KIROTEXT ●</text>
-  <text x="640" y="700" font-family="Courier New, monospace" font-size="14" fill="#445" text-anchor="middle" letter-spacing="4">TELETEXT REBORN · KIROWEEN 2026 · RESURRECTION</text>
+  <!-- Bottom bar — dark, no white -->
+  <text x="640" y="738" font-family="Courier New,monospace" font-size="20" fill="#00cccc" text-anchor="middle" letter-spacing="10">● KIROTEXT ●</text>
+  <text x="640" y="768" font-family="Courier New,monospace" font-size="13" fill="#336" text-anchor="middle" letter-spacing="5">TELETEXT REBORN · KIROWEEN 2026 · RESURRECTION</text>
 </svg>
