@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "root": "app",
+  "builds": [
+    { "src": "app/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "app/$1" }
+  ]
+}
