@@ -1,0 +1,7 @@
+{
+  "name": "js-syntax-check",
+  "description": "Check JS files for syntax errors on save",
+  "event": "file_save",
+  "filter": "**/*.js",
+  "command": "node --input-type=module < \"$FILE\" 2>&1 | head -5 || true"
+}

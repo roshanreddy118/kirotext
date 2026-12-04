@@ -1,0 +1,25 @@
+{
+  "NEWS": [
+    { "title": "TELETEXT RETURNS AFTER FOURTEEN YEARS OFF AIR", "desc": "Broadcast nostalgia revived in browser form as developers resurrect the 40 by 24 character grid for a new generation of news readers." },
+    { "title": "GLOBAL SUMMIT REACHES CLIMATE ACCORD", "desc": "Delegates agree on binding targets after marathon overnight talks in Geneva." },
+    { "title": "SPACE TELESCOPE SPOTS EARLIEST GALAXY YET", "desc": "Astronomers identify a galaxy formed just 280 million years after the Big Bang." },
+    { "title": "OCEAN CLEANUP PROJECT HITS MILESTONE", "desc": "Automated barriers have now removed over 100 tonnes of plastic from the Pacific gyre." },
+    { "title": "NEW ANTIBIOTICS APPROVED AFTER DECADE GAP", "desc": "Regulators clear first novel antibiotic class in eleven years, targeting resistant bacteria." }
+  ],
+  "TECHNOLOGY": [
+    { "title": "AI AGENTS NOW WRITE MOST NEW CODE", "desc": "Survey finds majority of shipping software is agent-generated, with humans reviewing specs rather than syntax." },
+    { "title": "RETRO COMPUTING FAIR DRAWS RECORD CROWD", "desc": "Ceefax enthusiasts demo working teletext decoders alongside modern recreations." },
+    { "title": "QUANTUM ERROR CORRECTION MILESTONE", "desc": "Researchers sustain logical qubits for a full hour, opening path to practical machines." },
+    { "title": "BROWSER MARKET SEES NEW ENTRANT", "desc": "Privacy-focused engine claims cold-start load times half those of current market leaders." }
+  ],
+  "SPORT": [
+    { "title": "TITLE RACE GOES TO FINAL DAY", "desc": "Two points separate the top three clubs with one match remaining in the season." },
+    { "title": "MARATHON RECORD FALLS IN CHICAGO", "desc": "Runner clips 41 seconds off the previous world best to finish in under two hours." },
+    { "title": "OLYMPIC HOSTS CONFIRMED FOR 2032", "desc": "Host city announced after close vote at the International Committee meeting in Paris." }
+  ],
+  "BUSINESS": [
+    { "title": "MARKETS RALLY ON RATE CUT HOPES", "desc": "Indices close at record highs as inflation eases for a sixth consecutive month." },
+    { "title": "CHIP MAKERS ANNOUNCE MEGA FAB", "desc": "Joint venture to build a 40 billion dollar semiconductor plant in central Europe." },
+    { "title": "RENEWABLES OVERTAKE FOSSIL FUELS IN EU", "desc": "Wind and solar generation exceeds combined oil and gas output for the first time." }
+  ]
+}

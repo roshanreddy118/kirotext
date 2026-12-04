@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIROTEXT — Teletext Reborn</title>
+  <meta name="description" content="Ceefax-style teletext portal rendering live news in an authentic 40×24 character grid. Kiroween 2026 — Resurrection category." />
+  <link rel="stylesheet" href="css/teletext.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23000'/><text x='2' y='22' font-family='monospace' font-size='14' fill='%2300cccc'>P100</text></svg>" />
+</head>
+<body>
+  <div class="brand-bar">
+    <span class="dot" aria-hidden="true"></span>
+    <span>KIROTEXT</span>
+    <span class="dot" aria-hidden="true"></span>
+  </div>
+
+  <div class="tv-bezel" role="main">
+    <div class="screen">
+      <div
+        id="grid"
+        role="region"
+        aria-live="polite"
+        aria-atomic="true"
+        aria-label="Teletext page content"
+      ></div>
+    </div>
+  </div>
+
+  <div class="bottom-bar">
+    <div id="status" role="status" aria-live="polite">STARTING<span class="cursor">_</span></div>
+    <div class="hint" aria-label="Keyboard shortcuts">
+      ← → PAGE &nbsp;|&nbsp; 100–499 DIAL &nbsp;|&nbsp; ESC INDEX
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
