@@ -185,18 +185,22 @@ body {
   justify-content: space-between;
   align-items: center;
   font-family: var(--font);
-  font-size: clamp(9px, 1.1vw, 11px);
-  color: #336;
+  font-size: clamp(10px, 1.2vw, 13px);
   letter-spacing: 0.12em;
   text-transform: uppercase;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 5px 10px;
 }
 
 #status {
-  color: #448;
+  color: var(--cyan);
   min-width: 12ch;
+  font-weight: bold;
 }
 
-.hint { color: #334; text-align: right; }
+.hint { color: #aaa; text-align: right; }
 
 /* ── Loading blink ── */
 @keyframes blink { 50% { opacity:0; } }
